@@ -1,0 +1,15 @@
+{
+    "groups": {
+        "g1": {
+            "users": [
+                "user_in_g1"
+            ],
+            "programs": [
+                "program_in_g1"
+            ],
+            "groups_users_included": [
+                "g2"
+            ]
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "name": "Prog 1",
+    "run": {
+        "type": "instant",
+        "path": "x_prog1.py",
+        "interpreter": "python"
+    }
+}
